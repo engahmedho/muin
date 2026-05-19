@@ -1,0 +1,79 @@
+/* Mueen App Styles */
+
+/* Wave animation for voice recording */
+@keyframes wave {
+  0% { height: 4px; }
+  100% { height: 24px; }
+}
+
+/* Bounce arrow animation */
+@keyframes bounce-arrow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* Reduced motion overrides */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* High contrast overrides */
+.high-contrast * {
+  border-color: #000 !important;
+}
+
+/* Line clamp utility */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Data list styling */
+datalist {
+  display: none;
+}
+
+/* Prevent text selection on interactive elements */
+button, [role="button"] {
+  user-select: none;
+}
+
+/* Custom focus styles */
+*:focus-visible {
+  outline: 3px solid var(--color-deep-teal, #0F4C5C);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.high-contrast *:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+}
